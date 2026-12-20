@@ -309,7 +309,8 @@ module LoopString
 End module 
 
 Module VEFString
-CONST V - E + F = 2
+  Dim V As Vertice,Dim E As Edge,Dim F As Face
+  CONST V - E + F = 2
 Structure Tetrahedron
       4 - 6 + 4 = 2
 end Structure
